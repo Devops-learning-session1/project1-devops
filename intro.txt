@@ -1,0 +1,3 @@
+Name: Ameer Khan
+Role: beginner DevOps student
+Learning: Git and GitHub
