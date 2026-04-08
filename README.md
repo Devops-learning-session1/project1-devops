@@ -6,3 +6,6 @@ GitHub Basics
 
 Week 1
 - GitHub Intro
+
+Week 2
+- Networking
