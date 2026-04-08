@@ -3,3 +3,6 @@
 ## DevOps Project 1
 
 GitHub Basics
+
+Week 1
+- GitHub Intro
